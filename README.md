@@ -36,7 +36,7 @@ pip install discord.py
 
 ---
 
-## 🔧 2️⃣ 환경 변수 설정 (봇 토큰)
+### 2️⃣ 환경 변수 설정 (봇 토큰)
 
 ### Windows (PowerShell):
 ```
