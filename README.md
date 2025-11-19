@@ -5,20 +5,20 @@
 기본적인 일반 티켓 + 우선순위 티켓을 모두 처리하며, JSON 지속 저장 및 CSV 로그 기록이 가능합니다.
 
 ## 핵심 기능
-### ✔ 일반 티켓 Queue
+### 일반 티켓 Queue
 - `/ticket_create` 로 생성  
 - `/ticket_next` 로 처리 (우선순위 없는 티켓 대상)
 
-### ✔ 우선순위 티켓 Priority Queue
+### 우선순위 티켓 Priority Queue
 - `/ticket_priority <id> <1~5>` 로 지정  
 - `/ticket_next` 호출 시 우선순위 티켓 먼저 처리  
 - `/ticket_priority_list` 로 목록 열람 (버튼 페이지네이션)
 
-### ✔ DM 기반 티켓 목록 UI
+### DM 기반 티켓 목록 UI
 - `/ticket_list` 사용 시 개인 DM으로 페이지네이션 UI 제공  
 - 버튼으로 페이지 이동 가능
 
-### ✔ JSON + C 이중 저장
+### JSON + C 이중 저장
 - JSON 파일로 영구 저장  
 - C Queue/Priority Queue 로 실행 중 빠른 작업  
 - 봇 실행 시 JSON → C 구조 자동 복원
@@ -27,7 +27,7 @@
 
 ## 🔧 설치 방법
 
-### 1️⃣ Python 설치 (3.11 ~ 3.13 지원)
+### 01. Python 설치 (3.11 ~ 3.13 지원)
 
 필요 패키지 설치:
 ```
@@ -36,7 +36,7 @@ pip install discord.py
 
 ---
 
-### 2️⃣ 환경 변수 설정 (봇 토큰)
+### 02. 환경 변수 설정 (봇 토큰)
 
 ### Windows (PowerShell):
 ```
@@ -50,7 +50,7 @@ export DISCORD_TOKEN="여기에_봇_토큰"
 
 ---
 
-### 3️⃣ DLL 빌드 방법 (ticketlib.dll)
+### 03. DLL 빌드 방법 (ticketlib.dll)
 
 ### Windows (MinGW-w64 설치 필요):
 ```
@@ -61,7 +61,7 @@ gcc -shared -o ticketlib.dll queue.c priority_queue.c error.c -O2
 
 ---
 
-## ✨ 사용 가능한 Slash Commands
+## 사용 가능한 Slash Commands
 
 | 명령어 | 설명 |
 |--------|------|
@@ -75,7 +75,7 @@ gcc -shared -o ticketlib.dll queue.c priority_queue.c error.c -O2
 
 ---
 
-## 🗂 로그 CSV 저장 형식 예시
+## 로그 CSV 저장 형식 예시
 
 ```
 ticket_id,user,message,created_at,processed_by,processed_at
@@ -83,7 +83,7 @@ ticket_id,user,message,created_at,processed_by,processed_at
 
 ---
 
-## 🛠 개발자 노트 [1.0ver]
+## 개발자 노트 [1.0ver]
 - C 성능 최적화
 - Queue: 배열 기반 FIFO  
 - JSON 저장으로 재시작해도 데이터 유지  
@@ -91,5 +91,3 @@ ticket_id,user,message,created_at,processed_by,processed_at
 
 ---
 
-## 📄 License
-MIT License
