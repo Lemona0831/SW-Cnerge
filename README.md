@@ -50,7 +50,7 @@ export DISCORD_TOKEN="여기에_봇_토큰"
 
 ---
 
-## 🔧 3️⃣ DLL 빌드 방법 (ticketlib.dll)
+### 3️⃣ DLL 빌드 방법 (ticketlib.dll)
 
 ### Windows (MinGW-w64 설치 필요):
 ```
